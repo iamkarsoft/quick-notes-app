@@ -1,0 +1,11 @@
+node_modules
+out
+dist
+.DS_Store
+
+# Personal data never belongs in the repo (the app keeps it in ~/Library/Application Support/Quick Notes)
+notes.json
+notes-*.json
+quick-notes*.json
+settings.json
+secrets.json
